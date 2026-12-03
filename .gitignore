@@ -1,0 +1,22 @@
+# Rust
+backend/target/
+backend/data/
+**/*.db
+**/*.db-*
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+
+# Archives / local artifacts
+*.zip
+*.tar.gz

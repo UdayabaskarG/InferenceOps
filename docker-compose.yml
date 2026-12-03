@@ -1,0 +1,23 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      INFERENCEOPS_BIND: "0.0.0.0:8080"
+      INFERENCEOPS_DB: "/data/inferenceops.db"
+      INFERENCEOPS_DEMO: "true"
+    volumes:
+      - io-data:/data
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  io-data:
